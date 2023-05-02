@@ -8,7 +8,7 @@ En particular, cuenta con una VPC en la región de North Virginia y entre los pr
 * Cognito
 * Route53
 * RDS
-
+img/diagrama-arquitectura.jpeg
 # Ambientes
 El proyecto cuenta actualmente con 5 ambientes disponibles:
 
@@ -23,3 +23,4 @@ Sobre la rama Prototype de los repositorios **sd-ui** y **sd-backend** se constr
 
 # Rama Dev
 En los mismos repositorios, sobre la rama Dev se encuentra construida la aplicación de Siembra Digital.
+
