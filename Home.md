@@ -1,6 +1,7 @@
 # Siembra Digital #
 
 Siembra Digital es un producto EdTech desarrollado en conjunto entre Software Natura y Editorial en Alianza.
+![diagrama-arquitectura](https://user-images.githubusercontent.com/96242829/235751634-9efbaef1-e363-4956-a3de-4cc9826493f4.jpeg)
 
 SIEMBRA es un programa educativo integral que propone un currículum planificado y sistémico que toma como base el programa de estudio vigente y añade una propuesta de integración de las áreas del conocimiento del Primer y Segundo Ciclo de la EEB. Siembra es una solución para la gestión educativa y para la comunidad educativa en general.
 
