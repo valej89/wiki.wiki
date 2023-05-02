@@ -1,7 +1,13 @@
 # Infraestructura
 Para implementar dicha arquitectura la infraestructura del proyecto se encuentra montada sobre Amazon Web Services.
-(img/diagrama-arquitectura.jpeg)
+
 En particular, cuenta con una VPC en la región de North Virginia y entre los principales servicios de AWS disponibilizados para el proyecto se encuentran:
+[Hola](img/diagrama-arquitectura.jpeg)
+
+
+
+
+
 
 * S3
 * EC2
