@@ -2,7 +2,7 @@
 Para implementar dicha arquitectura la infraestructura del proyecto se encuentra montada sobre Amazon Web Services.
 
 En particular, cuenta con una VPC en la región de North Virginia y entre los principales servicios de AWS disponibilizados para el proyecto se encuentran:
-![hola](img/diagrama-arquitectura.jpeg)
+![hola](https://github.com/valej89/wiki/tree/master/img/diagrama-arquitectura.jpeg)
 
 
 
