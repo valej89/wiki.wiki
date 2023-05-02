@@ -1,6 +1,6 @@
 # Infraestructura
 Para implementar dicha arquitectura la infraestructura del proyecto se encuentra montada sobre Amazon Web Services.
-
+(img/diagrama-arquitectura.jpeg)
 En particular, cuenta con una VPC en la región de North Virginia y entre los principales servicios de AWS disponibilizados para el proyecto se encuentran:
 
 * S3
@@ -8,7 +8,7 @@ En particular, cuenta con una VPC en la región de North Virginia y entre los pr
 * Cognito
 * Route53
 * RDS
-img/diagrama-arquitectura.jpeg
+
 # Ambientes
 El proyecto cuenta actualmente con 5 ambientes disponibles:
 
